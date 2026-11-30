@@ -1,0 +1,1593 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE SHADOW LEXICON — Archive of Dark Psychology &amp; Cognitive Defense</title>
+  <meta name="description" content="A modernist editorial archive examining covert manipulation, coercive persuasion, and empirical protocols for psychological self-defense." />
+  <link rel="canonical" href="https://shadowlexicon.org/index.html" id="canonical-link" />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:site_name" content="THE SHADOW LEXICON" />
+  <meta property="og:title" content="THE SHADOW LEXICON — Archive of Dark Psychology &amp; Cognitive Defense" id="og-title" />
+  <meta property="og:description" content="A modernist editorial archive examining covert manipulation, coercive persuasion, and empirical protocols for psychological self-defense." id="og-desc" />
+  <meta property="og:type" content="website" id="og-type" />
+  <meta property="og:url" content="https://shadowlexicon.org/index.html" id="og-url" />
+  <meta property="og:image" content="https://shadowlexicon.org/assets/hero.jpg" id="og-image" />
+
+  <!-- Google Analytics 4 (GA4) Snippet Placeholder -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX', { 'anonymize_ip': true });
+  </script>
+  -->
+
+  <!-- Dynamic JSON-LD Structured Data Container (Populated per route, incl. Article + BreadcrumbList) -->
+  <script type="application/ld+json" id="json-ld-schema">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "THE SHADOW LEXICON",
+    "url": "https://shadowlexicon.org/",
+    "description": "A modernist editorial archive examining covert manipulation, coercive persuasion, and empirical protocols for psychological self-defense."
+  }
+  </script>
+
+  <!-- Editorial Typography: Cormorant Garamond (Modernist Serif) + Inter (Clean Geometric Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0b0b0f',
+            charcoal: '#121218',
+            bone: '#f2efe9',
+            ash: '#9a968e',
+            oxblood: '#8b1e2d',
+            oxbloodHover: '#a62436',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --bg-primary: #0b0b0f;
+      --bg-elevated: #121218;
+      --text-primary: #f2efe9;
+      --text-muted: #9a968e;
+      --accent-oxblood: #8b1e2d;
+      --border-hairline: rgba(242, 239, 233, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      margin: 0;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Museum-poster hairline grid & structural precision */
+    .hairline-b {
+      border-bottom: 1px solid var(--border-hairline);
+    }
+    .hairline-t {
+      border-top: 1px solid var(--border-hairline);
+    }
+    .hairline-r {
+      border-right: 1px solid var(--border-hairline);
+    }
+    .hairline-l {
+      border-left: 1px solid var(--border-hairline);
+    }
+    .hairline-all {
+      border: 1px solid var(--border-hairline);
+    }
+
+    /* Two-line truncation for blog card excerpts */
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Architectural Chiaroscuro Hero Canvas Fallback + assets/hero.jpg layer */
+    .hero-artwork {
+      background-color: #0b0b0f;
+      background-image:
+        radial-gradient(circle at 72% 38%, rgba(139, 30, 45, 0.24) 0%, rgba(11, 11, 15, 0) 48%),
+        linear-gradient(125deg, #191922 0%, #0b0b0f 55%, #16090c 100%);
+    }
+
+    /* Subtle museum poster optical grain overlay */
+    .museum-grain {
+      background-image: radial-gradient(rgba(242, 239, 233, 0.045) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    /* Editorial typography refinements */
+    .poster-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: -0.025em;
+      line-height: 0.94;
+    }
+
+    .nav-link-active {
+      color: #f2efe9;
+      position: relative;
+    }
+    .nav-link-active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 100%;
+      height: 2px;
+      background-color: #8b1e2d;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b0b0f;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2a2933;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #8b1e2d;
+    }
+
+    /* Smooth view transition */
+    .page-fade-in {
+      animation: fadeSlideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col bg-obsidian text-bone selection:bg-oxblood selection:text-bone">
+
+  <!-- ===================================================================== -->
+  <!-- STICKY HEADER: Logo Text Left, Menu Right (Home, Blogs, About)        -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-50 bg-obsidian/95 backdrop-blur-md hairline-b">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-20 flex items-center justify-between">
+      <!-- Logo Text Left -->
+      <a href="index.html" data-route="index.html" class="group flex items-center gap-3.5 focus:outline-none">
+        <span class="inline-block w-2.5 h-2.5 bg-oxblood transition-transform duration-300 group-hover:scale-125" aria-hidden="true"></span>
+        <span class="font-serif text-xl sm:text-2xl tracking-[0.14em] uppercase font-semibold text-bone">
+          The Shadow Lexicon
+        </span>
+      </a>
+
+      <!-- Desktop Menu Right -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-10">
+        <a href="index.html" data-route="index.html" class="nav-item text-xs uppercase tracking-[0.2em] text-ash hover:text-bone transition-colors py-2">
+          Home
+        </a>
+        <a href="blogs.html" data-route="blogs.html" class="nav-item text-xs uppercase tracking-[0.2em] text-ash hover:text-bone transition-colors py-2">
+          Blogs
+        </a>
+        <a href="about.html" data-route="about.html" class="nav-item text-xs uppercase tracking-[0.2em] text-ash hover:text-bone transition-colors py-2">
+          About
+        </a>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+        class="md:hidden p-3 -mr-3 text-bone hover:text-oxblood focus:outline-none transition-colors"
+      >
+        <svg id="hamburger-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+          <path stroke-linecap="square" d="M3 7h18M3 12h18M3 17h18" />
+        </svg>
+        <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+          <path stroke-linecap="square" d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Hamburger Dropdown Menu -->
+    <nav
+      id="mobile-nav-drawer"
+      aria-label="Mobile Navigation"
+      class="hidden md:hidden bg-obsidian hairline-t px-6 py-6 space-y-2"
+    >
+      <a href="index.html" data-route="index.html" class="mobile-nav-item block py-3.5 px-2 text-sm uppercase tracking-[0.22em] text-ash hover:text-bone hairline-b">
+        01 &mdash; Home
+      </a>
+      <a href="blogs.html" data-route="blogs.html" class="mobile-nav-item block py-3.5 px-2 text-sm uppercase tracking-[0.22em] text-ash hover:text-bone hairline-b">
+        02 &mdash; Blogs
+      </a>
+      <a href="about.html" data-route="about.html" class="mobile-nav-item block py-3.5 px-2 text-sm uppercase tracking-[0.22em] text-ash hover:text-bone">
+        03 &mdash; About
+      </a>
+    </nav>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN DYNAMIC VIEWPORT (Renders index.html, blogs.html, about.html,    -->
+  <!-- and posts/post-1.html cleanly with full semantic markup)              -->
+  <!-- ===================================================================== -->
+  <main id="app-root" class="flex-grow"></main>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER: Museum Exhibition Colophon & Static Multi-File Code Inspector -->
+  <!-- ===================================================================== -->
+  <footer class="bg-obsidian hairline-t mt-auto">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start pb-10 hairline-b">
+        <div class="md:col-span-5">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-2 h-2 bg-oxblood inline-block"></span>
+            <span class="font-serif text-lg tracking-[0.16em] uppercase font-semibold">The Shadow Lexicon</span>
+          </div>
+          <p class="text-sm text-ash leading-relaxed max-w-sm">
+            An independent behavioral taxonomy dedicated to decoding covert manipulation, coercive control, and psychological autonomy.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 space-y-2">
+          <p class="text-[11px] uppercase tracking-[0.22em] text-ash mb-3">Exhibition Index</p>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" data-route="index.html" class="text-bone/80 hover:text-oxblood transition-colors">Home &mdash; Overview</a></li>
+            <li><a href="blogs.html" data-route="blogs.html" class="text-bone/80 hover:text-oxblood transition-colors">Blogs &mdash; Complete Monograph Grid</a></li>
+            <li><a href="posts/post-1.html" data-route="posts/post-1.html" class="text-bone/80 hover:text-oxblood transition-colors">Featured Study &mdash; Epistemic Erosion</a></li>
+            <li><a href="about.html" data-route="about.html" class="text-bone/80 hover:text-oxblood transition-colors">About &mdash; Methodology &amp; Ethics</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-3 space-y-3">
+          <p class="text-[11px] uppercase tracking-[0.22em] text-ash">Static Architecture</p>
+          <p class="text-xs text-ash leading-relaxed">
+            Zero-backend static deployment. Includes standalone HTML5 files, SEO metadata, JSON-LD, <code class="text-bone">robots.txt</code>, and <code class="text-bone">sitemap.xml</code>.
+          </p>
+          <button
+            id="open-source-modal-btn"
+            type="button"
+            class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] px-4 py-2.5 hairline-all hover:border-oxblood hover:bg-oxblood/15 text-bone transition-colors"
+          >
+            <span>Inspect Static Files</span>
+            <span aria-hidden="true">&nearr;</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-ash">
+        <p>&copy; 2026 THE SHADOW LEXICON. Educational &amp; Defensive Behavioral Research.</p>
+        <p class="tracking-[0.15em] uppercase text-[11px]">No Tracking Cookies &bull; Static HTML5 / CSS / Vanilla JS</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- STATIC MULTI-FILE SOURCE BUNDLE MODAL (For exporting exact multi-page -->
+  <!-- files: index.html, blogs.html, about.html, posts/post-1.html,         -->
+  <!-- robots.txt, sitemap.xml)                                              -->
+  <!-- ===================================================================== -->
+  <div
+    id="source-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="source-modal-title"
+    class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 sm:p-6"
+  >
+    <div class="bg-charcoal hairline-all w-full max-w-5xl max-h-[90vh] flex flex-col shadow-2xl">
+      <!-- Modal Header -->
+      <div class="px-6 py-4 hairline-b flex items-center justify-between bg-obsidian">
+        <div>
+          <span class="text-[10px] uppercase tracking-[0.24em] text-oxblood font-semibold block">Deployment Manifest</span>
+          <h2 id="source-modal-title" class="font-serif text-xl sm:text-2xl text-bone">Static Multi-Page File Bundle</h2>
+        </div>
+        <button
+          id="close-source-modal-btn"
+          type="button"
+          aria-label="Close source inspector"
+          class="p-2 text-ash hover:text-bone hairline-all"
+        >
+          &times; Close
+        </button>
+      </div>
+
+      <!-- File Tabs -->
+      <div id="source-file-tabs" class="flex flex-wrap gap-1 px-4 py-3 hairline-b bg-obsidian/70"></div>
+
+      <!-- Code Toolbar -->
+      <div class="px-6 py-2.5 hairline-b flex items-center justify-between bg-charcoal text-xs text-ash">
+        <span id="active-file-path" class="font-mono text-bone">index.html</span>
+        <button
+          id="copy-source-btn"
+          type="button"
+          class="px-3.5 py-1.5 bg-oxblood hover:bg-oxbloodHover text-bone uppercase tracking-[0.16em] text-[11px] font-medium transition-colors"
+        >
+          Copy File Source
+        </button>
+      </div>
+
+      <!-- Code Viewer -->
+      <pre class="p-6 overflow-auto text-xs font-mono text-bone/90 leading-relaxed flex-grow bg-[#09090c]"><code id="source-code-display"></code></pre>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- VANILLA JAVASCRIPT: Multi-Page Router, SEO/JSON-LD Updater, & Archive -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /**
+       * Curated Monograph Catalog (Dark Psychology & Defensive Protocols)
+       * Each entry includes bespoke editorial SVG artwork with lazy-loaded data/fallback
+       * so every card renders crisply offline or online without broken URLs.
+       */
+      const POSTS = [
+        {
+          id: 'post-1',
+          slug: 'posts/post-1.html',
+          catalogNo: 'EXHIBIT 01',
+          category: 'Epistemic Manipulation',
+          title: 'The Architecture of Gaslighting: Epistemic Erosion & Reality Testing',
+          date: 'November 14, 2026',
+          isoDate: '2026-11-14',
+          readTime: '8 MIN READ',
+          excerpt: 'How systematic contradiction, selective amnesia, and emotional invalidation dismantle a target’s confidence in their own memory—and how to build an external verification log.',
+          imageAlt: 'High-contrast architectural shadow intersecting a concrete museum wall symbolizing fractured perception',
+          svgArt: `
+            <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" class="w-full h-full object-cover">
+              <rect width="800" height="500" fill="#111116"/>
+              <polygon points="0,0 520,0 280,500 0,500" fill="#1a1a22"/>
+              <polygon points="520,0 800,0 800,500 280,500" fill="#0b0b0f"/>
+              <line x1="520" y1="0" x2="280" y2="500" stroke="#8b1e2d" stroke-width="3"/>
+              <circle cx="430" cy="230" r="95" fill="none" stroke="#f2efe9" stroke-opacity="0.22" stroke-width="1.5"/>
+              <circle cx="455" cy="245" r="95" fill="none" stroke="#8b1e2d" stroke-opacity="0.75" stroke-width="1.5"/>
+              <rect x="64" y="64" width="120" height="1" fill="#f2efe9" fill-opacity="0.35"/>
+            </svg>
+          `,
+          tacticSignature: 'Denial of documented events, reframing normal emotional reactions as instability, and shifting the burden of proof onto the person who was harmed.',
+          counterProtocol: 'Maintain contemporaneous written records immediately after high-friction interactions. Never debate your memory inside an escalated conversation; anchor to timestamped facts.',
+          sections: [
+            {
+              heading: 'I. The Mechanism of Epistemic Destabilization',
+              paragraphs: [
+                'Gaslighting rarely begins as an overt fabrication. In clinical and interpersonal observation, it operates incrementally—through subtle edits to shared history that force the target to choose between trusting their own sensory recall or preserving relational harmony.',
+                'When an individual repeatedly encounters calm, authoritative denial of events they directly witnessed, cognitive dissonance spikes. Over months, the target outsources their reality-testing apparatus to the manipulator, consulting the manipulator’s narrative before trusting their own perception.'
+              ]
+            },
+            {
+              heading: 'II. Linguistic Markers of Coercive Reframing',
+              paragraphs: [
+                'Manipulative communicators rely on predictable syntactic pivots to avoid accountability. Notice when a concrete inquiry about behavior ("You agreed to send the contract by Tuesday") is met with an attack on tone, intent, or mental clarity ("You are inventing conflict again").',
+                'This maneuver—commonly termed DARVO (Deny, Attack, and Reverse Victim and Offender)—converts a factual boundary check into a trial of the target’s character.'
+              ]
+            },
+            {
+              heading: 'III. Defensive Protocol: Externalized Anchoring',
+              paragraphs: [
+                'Because human working memory degrades under cortisol spikes, defending against epistemic erosion requires moving verification outside the nervous system. Keep a private, dated factual log recording exact quotes, commitments, and outcomes without emotional editorializing.',
+                'When a contradiction arises, state your observation once in neutral, non-defensive language, and disengage from circular debate. Clarity is achieved through boundary enforcement, never through persuading the manipulator to confess.'
+              ]
+            }
+          ]
+        },
+        {
+          id: 'post-2',
+          slug: 'posts/post-1.html#post-2',
+          catalogNo: 'EXHIBIT 02',
+          category: 'Conditioning Schedules',
+          title: 'Intermittent Reinforcement: Why Unpredictable Reward Locks Attention',
+          date: 'November 02, 2026',
+          isoDate: '2026-11-02',
+          readTime: '6 MIN READ',
+          excerpt: 'Drawn from behavioral psychology, variable-ratio reinforcement explains why alternating warmth and withdrawal creates stronger attachment than consistent affection.',
+          imageAlt: 'Minimalist geometric pendulum diagram illustrating erratic reward intervals on dark background',
+          svgArt: `
+            <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" class="w-full h-full object-cover">
+              <rect width="800" height="500" fill="#0e0e13"/>
+              <line x1="80" y1="250" x2="720" y2="250" stroke="#f2efe9" stroke-opacity="0.18" stroke-width="1"/>
+              <polyline points="80,250 170,250 200,110 230,360 265,250 430,250 460,90 495,390 530,250 720,250" fill="none" stroke="#8b1e2d" stroke-width="2.5"/>
+              <circle cx="200" cy="110" r="6" fill="#f2efe9"/>
+              <circle cx="460" cy="90" r="6" fill="#f2efe9"/>
+              <rect x="64" y="420" width="180" height="1" fill="#f2efe9" fill-opacity="0.25"/>
+            </svg>
+          `,
+          tacticSignature: 'Cycles of intense idealization followed by sudden coldness, unexplained silence, or moving goalposts that keep the target working for baseline approval.',
+          counterProtocol: 'Evaluate relationships by their baseline consistency rather than their peak highs. Track behavioral patterns over a 30-day window rather than isolated apologies.',
+          sections: [
+            {
+              heading: 'I. The Neurobiology of Variable Reward',
+              paragraphs: [
+                'In B.F. Skinner’s operant conditioning experiments, subjects given a reward every time they pressed a lever stopped pressing soon after the reward ceased. Subjects rewarded on an unpredictable, variable schedule pressed the lever compulsively.',
+                'In interpersonal dynamics, sporadic validation paired with prolonged withholding triggers anticipatory dopamine surges—keeping the target hyper-focused on decoding what will restore warmth.'
+              ]
+            },
+            {
+              heading: 'II. Breaking the Trauma Bond Loop',
+              paragraphs: [
+                'Recognition begins by separating relief from genuine security. The euphoria felt when a manipulator ends a cold shoulder is not intimacy; it is the sudden removal of induced anxiety.',
+                'Establish non-negotiable standards for baseline respect and refuse to chase approval when warmth is arbitrarily withdrawn.'
+              ]
+            }
+          ]
+        },
+        {
+          id: 'post-3',
+          slug: 'posts/post-1.html#post-3',
+          catalogNo: 'EXHIBIT 03',
+          category: 'Boundary Subversion',
+          title: 'Strategic Weaponized Incompetence & Manufactured Urgency',
+          date: 'October 19, 2026',
+          isoDate: '2026-10-19',
+          readTime: '7 MIN READ',
+          excerpt: 'Examining how feigned helplessness and artificial time pressure bypass rational scrutiny in workplaces, negotiations, and domestic partnerships.',
+          imageAlt: 'Split monochrome architectural columns showing structural imbalance and pressure points',
+          svgArt: `
+            <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" class="w-full h-full object-cover">
+              <rect width="800" height="500" fill="#101015"/>
+              <rect x="140" y="90" width="220" height="320" fill="#181820" stroke="#f2efe9" stroke-opacity="0.16"/>
+              <rect x="440" y="150" width="220" height="260" fill="#8b1e2d" fill-opacity="0.22" stroke="#8b1e2d" stroke-width="1.5"/>
+              <line x1="140" y1="90" x2="660" y2="410" stroke="#f2efe9" stroke-opacity="0.22" stroke-dasharray="6 6"/>
+            </svg>
+          `,
+          tacticSignature: 'Performing tasks poorly to offload responsibility, or demanding immediate decisions ("sign right now") to prevent due diligence.',
+          counterProtocol: 'Introduce a mandatory 24-hour cooling buffer for high-stakes commitments and allow natural consequences to stand rather than rescuing deliberate underperformance.',
+          sections: [
+            {
+              heading: 'I. Manufactured Urgency as Cognitive Bypass',
+              paragraphs: [
+                'Time scarcity narrows attentional bandwidth. When a negotiator, salesperson, or partner insists an opportunity will vanish within minutes unless you comply, they are intentionally suppressing prefrontal verification.',
+                'A legitimate offer withstands a 24-hour review. Anything that collapses under basic scrutiny was designed to exploit haste.'
+              ]
+            },
+            {
+              heading: 'II. Neutralizing Feigned Helplessness',
+              paragraphs: [
+                'When someone repeatedly claims inability to execute straightforward responsibilities despite clear instructions, resist stepping in to complete the task for them. Transfer ownership cleanly and allow incomplete outcomes to remain attached to the responsible party.'
+              ]
+            }
+          ]
+        },
+        {
+          id: 'post-4',
+          slug: 'posts/post-1.html#post-4',
+          catalogNo: 'EXHIBIT 04',
+          category: 'Social Triangulation',
+          title: 'Triangulation & Reputation Framing in Closed Social Systems',
+          date: 'October 04, 2026',
+          isoDate: '2026-10-04',
+          readTime: '9 MIN READ',
+          excerpt: 'How covert actors insert third parties into dyadic conflicts to manufacture rivalry, isolate dissenters, and control narrative consensus.',
+          imageAlt: 'Three intersecting crimson and ivory vectors forming an asymmetrical triangle on obsidian field',
+          svgArt: `
+            <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" class="w-full h-full object-cover">
+              <rect width="800" height="500" fill="#0b0b0f"/>
+              <polygon points="400,85 630,395 170,395" fill="none" stroke="#f2efe9" stroke-opacity="0.28" stroke-width="1.5"/>
+              <polygon points="400,145 570,370 230,370" fill="#8b1e2d" fill-opacity="0.18" stroke="#8b1e2d" stroke-width="1.5"/>
+              <circle cx="400" cy="85" r="7" fill="#8b1e2d"/>
+              <circle cx="630" cy="395" r="5" fill="#f2efe9"/>
+              <circle cx="170" cy="395" r="5" fill="#f2efe9"/>
+            </svg>
+          `,
+          tacticSignature: 'Relaying fabricated or distorted third-party criticisms ("Everyone noticed you were defensive") to induce paranoia and prevent direct communication.',
+          counterProtocol: 'Refuse secondhand commentary. Communicate directly with the third party or decline to engage with unverified hearsay.',
+          sections: [
+            {
+              heading: 'I. The Geometry of Triangulation',
+              paragraphs: [
+                'Direct two-person communication allows discrepancies to be resolved rapidly. Triangulation disrupts this channel by routing messages through a central manipulator who curates what each side hears.',
+                'By pitting colleagues, siblings, or partners against one another, the triangulator positions themselves as the indispensable mediator while quietly eroding horizontal trust.'
+              ]
+            },
+            {
+              heading: 'II. Collapsing the Triangle',
+              paragraphs: [
+                'The cleanest defense against triangulation is direct verification. Respond to "X said you were difficult" with "Thank you for mentioning it—I will speak with X directly." Watch how rapidly secondhand reports cease once direct channels are re-established.'
+              ]
+            }
+          ]
+        },
+        {
+          id: 'post-5',
+          slug: 'posts/post-1.html#post-5',
+          catalogNo: 'EXHIBIT 05',
+          category: 'Emotional Leverage',
+          title: 'Guilt Induction, Moral Inversion & Covert Martyrdom',
+          date: 'September 21, 2026',
+          isoDate: '2026-09-21',
+          readTime: '7 MIN READ',
+          excerpt: 'Decoding the covert contract: unsolicited favors deployed as future debt instruments to punish autonomy and compel compliance.',
+          imageAlt: 'Monochrome museum poster grid with an oxblood counterweight suspended off-center',
+          svgArt: `
+            <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" class="w-full h-full object-cover">
+              <rect width="800" height="500" fill="#111117"/>
+              <line x1="400" y1="0" x2="400" y2="500" stroke="#f2efe9" stroke-opacity="0.12"/>
+              <line x1="0" y1="250" x2="800" y2="250" stroke="#f2efe9" stroke-opacity="0.12"/>
+              <rect x="260" y="170" width="140" height="160" fill="#f2efe9" fill-opacity="0.06" stroke="#f2efe9" stroke-opacity="0.3"/>
+              <rect x="400" y="210" width="160" height="160" fill="#8b1e2d" fill-opacity="0.8"/>
+            </svg>
+          `,
+          tacticSignature: 'Keeping a silent ledger of unrequested sacrifices and weaponizing them the moment you express an independent preference or say no.',
+          counterProtocol: 'Distinguish genuine generosity (given freely without strings) from covert transactions. Decline unrequested favors when unspoken strings are attached.',
+          sections: [
+            {
+              heading: 'I. Unsolicited Debt Instruments',
+              paragraphs: [
+                'Healthy generosity carries no hidden invoice. Coercive martyrdom, by contrast, imposes unasked-for sacrifices onto you so that future autonomy feels like betrayal.',
+                'When a boundary is met with "After everything I have done for you," you are witnessing a covert contract being called due.'
+              ]
+            },
+            {
+              heading: 'II. Calibrating Healthy Guilt vs. Induced Shame',
+              paragraphs: [
+                'Healthy guilt signals that you violated your own ethical standard. Induced guilt signals that you violated someone else’s unspoken demand for control. Learn to tolerate temporary disapproval without forfeiting legitimate boundaries.'
+              ]
+            }
+          ]
+        },
+        {
+          id: 'post-6',
+          slug: 'posts/post-1.html#post-6',
+          catalogNo: 'EXHIBIT 06',
+          category: 'Defensive Architecture',
+          title: 'The Gray Rock Protocol: Tactical Low-Reactivity in High-Conflict Zones',
+          date: 'September 08, 2026',
+          isoDate: '2026-09-08',
+          readTime: '6 MIN READ',
+          excerpt: 'Operationalizing emotional neutrality, brief factual responses, and informational firewalls when immediate exit from a manipulative environment is not yet possible.',
+          imageAlt: 'Dense basalt monolith silhouette framed in sharp minimalist museum border',
+          svgArt: `
+            <svg viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg" class="w-full h-full object-cover">
+              <rect width="800" height="500" fill="#0b0b0f"/>
+              <rect x="290" y="95" width="220" height="310" fill="#1c1c24" stroke="#f2efe9" stroke-opacity="0.24"/>
+              <rect x="315" y="120" width="170" height="260" fill="#131319"/>
+              <line x1="250" y1="405" x2="550" y2="405" stroke="#8b1e2d" stroke-width="3"/>
+            </svg>
+          `,
+          tacticSignature: 'Provocation baiting—insults, false accusations, or sudden crises engineered solely to harvest an emotional reaction.',
+          counterProtocol: 'Adopt BIFF responses (Brief, Informative, Friendly, Firm). Starve provocation of emotional supply while preparing structural separation.',
+          sections: [
+            {
+              heading: 'I. Emotional Reactivity as Fuel',
+              paragraphs: [
+                'High-conflict manipulators feed on visible agitation—whether anger, tears, or exhaustive self-justification. Every defensive paragraph you write supplies new material to twist.',
+                'The Gray Rock method reduces your behavioral surface area: calm posture, neutral vocal cadence, and strictly logistical answers.'
+              ]
+            },
+            {
+              heading: 'II. Transitional Strategy, Not Permanent Residence',
+              paragraphs: [
+                'Emotional dampening is a tactical shield for co-parenting handoffs, workplace exits, or legal transitions. Pair low-reactivity in public with authentic emotional processing in safe, verified support networks.'
+              ]
+            }
+          ]
+        }
+      ];
+
+      /**
+       * Generate an encoded SVG data URI for crisp lazy-loaded <img> tags
+       */
+      function svgToDataUri(svgString) {
+        return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svgString.trim());
+      }
+
+      /**
+       * Page Metadata & JSON-LD Updater (Simulates full multi-page head parity)
+       */
+      function updateDocumentHead(route, activePost) {
+        const canonicalEl = document.getElementById('canonical-link');
+        const ogTitleEl = document.getElementById('og-title');
+        const ogDescEl = document.getElementById('og-desc');
+        const ogTypeEl = document.getElementById('og-type');
+        const ogUrlEl = document.getElementById('og-url');
+        const jsonLdEl = document.getElementById('json-ld-schema');
+        let metaDescEl = document.querySelector('meta[name="description"]');
+
+        let pageTitle = 'THE SHADOW LEXICON — Archive of Dark Psychology & Cognitive Defense';
+        let pageDesc = 'A modernist editorial archive examining covert manipulation, coercive persuasion, and empirical protocols for psychological self-defense.';
+        let pageUrl = 'https://shadowlexicon.org/index.html';
+        let ogType = 'website';
+        let schemaPayload = {
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: 'THE SHADOW LEXICON',
+          url: 'https://shadowlexicon.org/',
+          description: pageDesc
+        };
+
+        if (route === 'blogs.html') {
+          pageTitle = 'Monograph Index (Blogs) — THE SHADOW LEXICON';
+          pageDesc = 'Browse illustrated essays and defensive protocols decoding gaslighting, intermittent reinforcement, triangulation, and covert coercion.';
+          pageUrl = 'https://shadowlexicon.org/blogs.html';
+          schemaPayload = {
+            '@context': 'https://schema.org',
+            '@type': 'CollectionPage',
+            name: pageTitle,
+            url: pageUrl,
+            description: pageDesc
+          };
+        } else if (route === 'about.html') {
+          pageTitle = 'About & Defensive Methodology — THE SHADOW LEXICON';
+          pageDesc = 'Editorial manifesto, ethical boundaries, and empirical behavioral frameworks behind The Shadow Lexicon.';
+          pageUrl = 'https://shadowlexicon.org/about.html';
+          schemaPayload = {
+            '@context': 'https://schema.org',
+            '@type': 'AboutPage',
+            name: pageTitle,
+            url: pageUrl,
+            description: pageDesc
+          };
+        } else if (route.startsWith('posts/post-1.html')) {
+          const post = activePost || POSTS[0];
+          pageTitle = `${post.title} — THE SHADOW LEXICON`;
+          pageDesc = post.excerpt;
+          pageUrl = `https://shadowlexicon.org/${post.slug}`;
+          ogType = 'article';
+
+          // Combined Article + BreadcrumbList JSON-LD Graph
+          schemaPayload = {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'Article',
+                headline: post.title,
+                description: post.excerpt,
+                datePublished: post.isoDate,
+                dateModified: post.isoDate,
+                author: {
+                  '@type': 'Organization',
+                  name: 'The Shadow Lexicon Editorial Board'
+                },
+                publisher: {
+                  '@type': 'Organization',
+                  name: 'THE SHADOW LEXICON',
+                  logo: {
+                    '@type': 'ImageObject',
+                    url: 'https://shadowlexicon.org/assets/hero.jpg'
+                  }
+                },
+                mainEntityOfPage: {
+                  '@type': 'WebPage',
+                  '@id': pageUrl
+                }
+              },
+              {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  {
+                    '@type': 'ListItem',
+                    position: 1,
+                    name: 'Home',
+                    item: 'https://shadowlexicon.org/index.html'
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 2,
+                    name: 'Blogs',
+                    item: 'https://shadowlexicon.org/blogs.html'
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 3,
+                    name: post.title,
+                    item: pageUrl
+                  }
+                ]
+              }
+            ]
+          };
+        }
+
+        document.title = pageTitle;
+        if (metaDescEl) metaDescEl.setAttribute('content', pageDesc);
+        if (canonicalEl) canonicalEl.setAttribute('href', pageUrl);
+        if (ogTitleEl) ogTitleEl.setAttribute('content', pageTitle);
+        if (ogDescEl) ogDescEl.setAttribute('content', pageDesc);
+        if (ogTypeEl) ogTypeEl.setAttribute('content', ogType);
+        if (ogUrlEl) ogUrlEl.setAttribute('content', pageUrl);
+        if (jsonLdEl) jsonLdEl.textContent = JSON.stringify(schemaPayload, null, 2);
+      }
+
+      /**
+       * VIEW 1: index.html (Full-screen Hero + Museum Exhibition Preview)
+       */
+      function renderHomeView() {
+        const featuredPosts = POSTS.slice(0, 3);
+        return `
+          <div class="page-fade-in">
+            <!-- FULL-SCREEN HERO SECTION (assets/hero.jpg + 60% dark #0b0b0f overlay) -->
+            <section class="relative min-h-[calc(100vh-5rem)] w-full flex items-center overflow-hidden hairline-b hero-artwork">
+              <!-- Primary assets/hero.jpg image with resilient SVG architectural shadow fallback -->
+              <img
+                src="assets/hero.jpg"
+                alt="Dramatic chiaroscuro shadows cast across a minimalist concrete museum gallery"
+                class="absolute inset-0 w-full h-full object-cover object-center opacity-80"
+                onerror="this.style.display='none'"
+              />
+
+              <!-- Architectural Chiaroscuro SVG Sculpture Layer (ensures iconic poster composition even when assets/hero.jpg is absent) -->
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 1440 900"
+                preserveAspectRatio="xMidYMid slice"
+                class="absolute inset-0 w-full h-full pointer-events-none opacity-85"
+              >
+                <defs>
+                  <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#f2efe9" stop-opacity="0.14" />
+                    <stop offset="55%" stop-color="#8b1e2d" stop-opacity="0.16" />
+                    <stop offset="100%" stop-color="#0b0b0f" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <polygon points="880,0 1440,0 1440,900 540,900" fill="url(#beamGrad)" />
+                <line x1="880" y1="0" x2="540" y2="900" stroke="#8b1e2d" stroke-width="2" stroke-opacity="0.75" />
+                <circle cx="1040" cy="430" r="240" fill="none" stroke="#f2efe9" stroke-opacity="0.12" stroke-width="1" />
+                <circle cx="1095" cy="465" r="240" fill="none" stroke="#8b1e2d" stroke-opacity="0.45" stroke-width="1.5" />
+              </svg>
+
+              <!-- Mandatory 60% Dark Overlay (#0b0b0f) -->
+              <div class="absolute inset-0 bg-[#0b0b0f]/60 museum-grain" aria-hidden="true"></div>
+
+              <!-- Hero Poster Content -->
+              <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-20 w-full">
+                <div class="max-w-4xl">
+                  <div class="inline-flex items-center gap-3 px-3.5 py-1.5 hairline-all bg-obsidian/70 backdrop-blur-sm mb-8">
+                    <span class="w-2 h-2 bg-oxblood"></span>
+                    <span class="text-[11px] uppercase tracking-[0.26em] text-bone/90">
+                      Permanent Exhibition &bull; Behavioral Self-Defense
+                    </span>
+                  </div>
+
+                  <h1 class="poster-title text-5xl sm:text-7xl lg:text-[5.5rem] font-semibold text-bone mb-6">
+                    Anatomy of<br />
+                    <span class="italic font-normal text-bone/95">Covert Persuasion.</span>
+                  </h1>
+
+                  <!-- One-line subtitle -->
+                  <p class="text-base sm:text-xl text-bone/85 font-light tracking-wide max-w-2xl mb-11 leading-relaxed">
+                    Recognising psychological manipulation, dismantling coercive tactics, and fortifying cognitive autonomy.
+                  </p>
+
+                  <!-- Large CTA Button linking to blogs.html -->
+                  <div class="flex flex-wrap items-center gap-5">
+                    <a
+                      href="blogs.html"
+                      data-route="blogs.html"
+                      class="inline-flex items-center justify-center gap-4 bg-oxblood hover:bg-oxbloodHover text-bone text-sm sm:text-base uppercase tracking-[0.2em] font-medium px-9 py-5 transition-all duration-300 border border-oxblood hover:border-bone/40 shadow-2xl"
+                    >
+                      <span>Click here to Read</span>
+                      <span aria-hidden="true" class="text-lg leading-none">&rarr;</span>
+                    </a>
+
+                    <a
+                      href="about.html"
+                      data-route="about.html"
+                      class="inline-flex items-center justify-center text-xs uppercase tracking-[0.22em] text-bone/80 hover:text-bone px-6 py-5 hairline-all bg-obsidian/50 hover:bg-obsidian/80 transition-colors"
+                    >
+                      Exhibition Manifesto
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Poster Coordinate Strip -->
+              <div class="hidden sm:flex absolute bottom-0 inset-x-0 z-10 hairline-t bg-obsidian/70 backdrop-blur-sm">
+                <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-3.5 w-full flex items-center justify-between text-[11px] uppercase tracking-[0.22em] text-ash">
+                  <span>Index 01 &mdash; 06 Monographs</span>
+                  <span>Classification: Defensive Psychology</span>
+                  <span>Zero-Backend Static Archive</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- CURATED MONOGRAPHS PREVIEW SECTION -->
+            <section aria-labelledby="featured-heading" class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-20 sm:py-28">
+              <div class="flex flex-col md:flex-row md:items-end justify-between pb-10 mb-12 hairline-b gap-6">
+                <div>
+                  <span class="text-xs uppercase tracking-[0.24em] text-oxblood font-semibold block mb-3">
+                    Curated Dossiers
+                  </span>
+                  <h2 id="featured-heading" class="font-serif text-3xl sm:text-5xl font-semibold text-bone">
+                    Selected Field Studies
+                  </h2>
+                </div>
+                <a
+                  href="blogs.html"
+                  data-route="blogs.html"
+                  class="text-xs uppercase tracking-[0.22em] text-bone hover:text-oxblood transition-colors inline-flex items-center gap-2 self-start md:self-auto"
+                >
+                  <span>View Full Archive (06)</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                ${featuredPosts.map(post => renderBlogCard(post)).join('')}
+              </div>
+            </section>
+
+            <!-- THREE-PILLAR DEFENSIVE FRAMEWORK -->
+            <section aria-label="Defensive Framework" class="bg-charcoal hairline-t">
+              <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-20">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-0 hairline-all bg-obsidian">
+                  <div class="p-8 sm:p-10 hairline-b md:hairline-b-0 md:hairline-r">
+                    <span class="text-xs font-mono text-oxblood tracking-[0.2em] block mb-4">PROTOCOL 01</span>
+                    <h3 class="font-serif text-2xl font-semibold text-bone mb-3">Pattern Recognition</h3>
+                    <p class="text-sm text-ash leading-relaxed">
+                      Isolate behavioral mechanics—such as DARVO, intermittent reinforcement, and triangulation—from emotional noise in real time.
+                    </p>
+                  </div>
+                  <div class="p-8 sm:p-10 hairline-b md:hairline-b-0 md:hairline-r">
+                    <span class="text-xs font-mono text-oxblood tracking-[0.2em] block mb-4">PROTOCOL 02</span>
+                    <h3 class="font-serif text-2xl font-semibold text-bone mb-3">Epistemic Anchoring</h3>
+                    <p class="text-sm text-ash leading-relaxed">
+                      Replace reactive self-doubt with timestamped factual logs and external reality-testing benchmarks that withstand historical revisionism.
+                    </p>
+                  </div>
+                  <div class="p-8 sm:p-10">
+                    <span class="text-xs font-mono text-oxblood tracking-[0.2em] block mb-4">PROTOCOL 03</span>
+                    <h3 class="font-serif text-2xl font-semibold text-bone mb-3">Asymmetric Disengagement</h3>
+                    <p class="text-sm text-ash leading-relaxed">
+                      Deprive high-conflict actors of emotional supply through low-reactivity communication and clean structural boundaries.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        `;
+      }
+
+      /**
+       * Reusable Blog Card Component (Image, Title, Date, 2-line excerpt, Read link)
+       */
+      function renderBlogCard(post) {
+        const imgSrc = svgToDataUri(post.svgArt);
+        return `
+          <article class="group bg-charcoal hairline-all flex flex-col justify-between transition-colors duration-300 hover:border-bone/35">
+            <div>
+              <!-- Card Image with lazy loading & descriptive alt text -->
+              <a href="${post.slug}" data-route="${post.slug}" class="block relative aspect-[16/10] overflow-hidden bg-obsidian hairline-b">
+                <img
+                  src="${imgSrc}"
+                  alt="${post.imageAlt}"
+                  loading="lazy"
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <span class="absolute top-3 left-3 bg-obsidian/90 px-2.5 py-1 text-[10px] uppercase tracking-[0.22em] text-bone hairline-all">
+                  ${post.catalogNo}
+                </span>
+              </a>
+
+              <div class="p-6 sm:p-7">
+                <!-- Date & Category -->
+                <div class="flex items-center justify-between gap-2 text-[11px] uppercase tracking-[0.18em] text-ash mb-3">
+                  <time datetime="${post.isoDate}">${post.date}</time>
+                  <span class="text-oxblood font-medium">${post.category}</span>
+                </div>
+
+                <!-- Title -->
+                <h3 class="font-serif text-2xl font-semibold text-bone leading-snug mb-3 group-hover:text-bone/90">
+                  <a href="${post.slug}" data-route="${post.slug}" class="focus:outline-none">
+                    ${post.title}
+                  </a>
+                </h3>
+
+                <!-- 2-line excerpt -->
+                <p class="text-sm text-ash leading-relaxed line-clamp-2">
+                  ${post.excerpt}
+                </p>
+              </div>
+            </div>
+
+            <!-- Read Link -->
+            <div class="px-6 sm:px-7 py-4 hairline-t flex items-center justify-between bg-obsidian/40">
+              <a
+                href="${post.slug}"
+                data-route="${post.slug}"
+                class="inline-flex items-center gap-2.5 text-xs uppercase tracking-[0.22em] font-medium text-bone group-hover:text-oxblood transition-colors"
+              >
+                <span>Read</span>
+                <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">&rarr;</span>
+              </a>
+              <span class="text-[10px] uppercase tracking-[0.18em] text-ash">${post.readTime}</span>
+            </div>
+          </article>
+        `;
+      }
+
+      /**
+       * VIEW 2: blogs.html (Card Grid + Category Filter)
+       */
+      function renderBlogsView(selectedCategory = 'ALL') {
+        const categories = ['ALL', ...new Set(POSTS.map(p => p.category))];
+        const filteredPosts = selectedCategory === 'ALL'
+          ? POSTS
+          : POSTS.filter(p => p.category === selectedCategory);
+
+        return `
+          <div class="page-fade-in max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 py-16 sm:py-24">
+            <!-- Exhibition Header -->
+            <header class="pb-10 mb-12 hairline-b">
+              <div class="flex items-center gap-3 mb-4">
+                <span class="w-2.5 h-2.5 bg-oxblood"></span>
+                <span class="text-xs uppercase tracking-[0.25em] text-ash">Catalog &mdash; 2026 Collection</span>
+              </div>
+              <h1 class="poster-title text-4xl sm:text-6xl font-semibold text-bone mb-5">
+                Monographs on Coercion &amp; Defense
+              </h1>
+              <p class="text-base sm:text-lg text-ash max-w-2xl font-light leading-relaxed">
+                Structured analyses of covert psychological influence, paired with actionable verification and boundary protocols.
+              </p>
+
+              <!-- Minimalist Category Filter Bar -->
+              <div role="tablist" aria-label="Filter monographs by category" class="flex flex-wrap gap-2.5 mt-9">
+                ${categories.map(cat => {
+                  const active = cat === selectedCategory;
+                  return `
+                    <button
+                      type="button"
+                      data-category="${cat}"
+                      class="category-filter-btn px-4 py-2 text-[11px] uppercase tracking-[0.2em] transition-colors hairline-all ${
+                        active
+                          ? 'bg-oxblood text-bone border-oxblood'
+                          : 'bg-charcoal text-ash hover:text-bone'
+                      }"
+                    >
+                      ${cat}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </header>
+
+            <!-- Card Grid: image, title, date, 2-line excerpt, Read link -->
+            <section aria-label="Blog articles grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              ${filteredPosts.map(post => renderBlogCard(post)).join('')}
+            </section>
+          </div>
+        `;
+      }
+
+      /**
+       * VIEW 3: about.html (Editorial Manifesto, Methodology, Ethical Stance)
+       */
+      function renderAboutView() {
+        return `
+          <div class="page-fade-in max-w-5xl mx-auto px-5 sm:px-8 lg:px-12 py-16 sm:py-24">
+            <header class="pb-10 mb-12 hairline-b">
+              <div class="flex items-center gap-3 mb-4">
+                <span class="w-2.5 h-2.5 bg-oxblood"></span>
+                <span class="text-xs uppercase tracking-[0.25em] text-ash">Curatorial Statement</span>
+              </div>
+              <h1 class="poster-title text-4xl sm:text-6xl font-semibold text-bone mb-6">
+                Illumination as Cognitive Armor.
+              </h1>
+              <p class="text-lg sm:text-xl text-bone/85 font-light leading-relaxed max-w-3xl">
+                The Shadow Lexicon exists for a single purpose: to demystify covert psychological manipulation so ordinary individuals can recognize coercive patterns early and exit intact.
+              </p>
+            </header>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+              <div class="md:col-span-8 space-y-8 text-base text-bone/85 leading-relaxed">
+                <section>
+                  <h2 class="font-serif text-3xl font-semibold text-bone mb-4">I. Why Name the Mechanism?</h2>
+                  <p class="mb-4">
+                    Covert manipulation relies on ambiguity. When a target lacks precise vocabulary for what is occurring—such as epistemic gaslighting, variable-ratio reinforcement, or social triangulation—they instinctively turn inward and assume personal fault.
+                  </p>
+                  <p>
+                    Borrowing the visual discipline of modernist museum catalogs, each monograph isolates a specific behavioral tactic, strips away sensationalism, and documents both its structural signature and its counter-protocol.
+                  </p>
+                </section>
+
+                <section class="pt-6 hairline-t">
+                  <h2 class="font-serif text-3xl font-semibold text-bone mb-4">II. Ethical Boundary: Strictly Defensive</h2>
+                  <p class="mb-4">
+                    Popular internet discourse often glamorizes "dark psychology" as an offensive toolkit for dominance. We reject that premise entirely. Coercive tactics erode trust, inflict measurable psychological trauma, and degrade human agency.
+                  </p>
+                  <p>
+                    Every framework published in this archive is written strictly for <strong class="text-bone font-medium">recognition, boundary preservation, and self-defense</strong>—drawing upon established literature in social psychology, clinical trauma research, and negotiation theory.
+                  </p>
+                </section>
+              </div>
+
+              <aside class="md:col-span-4 bg-charcoal hairline-all p-7 space-y-6">
+                <div>
+                  <span class="text-[11px] uppercase tracking-[0.22em] text-oxblood font-semibold block mb-2">
+                    Editorial Standards
+                  </span>
+                  <h3 class="font-serif text-2xl text-bone">Archive Principles</h3>
+                </div>
+                <ul class="space-y-4 text-sm text-ash">
+                  <li class="pb-3 hairline-b">
+                    <strong class="text-bone block mb-1">01. Evidence Over Mysticism</strong>
+                    Grounded in peer-reviewed behavioral science rather than pop-psychology myths.
+                  </li>
+                  <li class="pb-3 hairline-b">
+                    <strong class="text-bone block mb-1">02. Actionable Counter-Protocols</strong>
+                    Every diagnostic essay pairs analysis with concrete reality-testing and boundary steps.
+                  </li>
+                  <li>
+                    <strong class="text-bone block mb-1">03. Static Privacy Architecture</strong>
+                    No invasive behavioral profiling, dark-pattern popups, or manipulative retention loops.
+                  </li>
+                </ul>
+                <a
+                  href="blogs.html"
+                  data-route="blogs.html"
+                  class="block text-center bg-oxblood hover:bg-oxbloodHover text-bone text-xs uppercase tracking-[0.2em] py-3.5 px-5 transition-colors"
+                >
+                  Explore the Monographs
+                </a>
+              </aside>
+            </div>
+          </div>
+        `;
+      }
+
+      /**
+       * VIEW 4: posts/post-1.html (Full Article Template with Breadcrumbs,
+       * Tactic Signature, Counter-Protocol, and Next/Previous Navigation)
+       */
+      function renderPostView(post) {
+        const currentIndex = POSTS.findIndex(p => p.id === post.id);
+        const prevPost = currentIndex > 0 ? POSTS[currentIndex - 1] : null;
+        const nextPost = currentIndex < POSTS.length - 1 ? POSTS[currentIndex + 1] : null;
+        const imgSrc = svgToDataUri(post.svgArt);
+
+        return `
+          <article class="page-fade-in max-w-4xl mx-auto px-5 sm:px-8 lg:px-12 py-12 sm:py-20">
+            <!-- Semantic Breadcrumb Navigation (Matches BreadcrumbList JSON-LD) -->
+            <nav aria-label="Breadcrumb" class="mb-8 text-xs uppercase tracking-[0.2em] text-ash">
+              <ol class="flex flex-wrap items-center gap-2.5">
+                <li><a href="index.html" data-route="index.html" class="hover:text-bone transition-colors">Home</a></li>
+                <li aria-hidden="true" class="text-oxblood">/</li>
+                <li><a href="blogs.html" data-route="blogs.html" class="hover:text-bone transition-colors">Blogs</a></li>
+                <li aria-hidden="true" class="text-oxblood">/</li>
+                <li class="text-bone truncate max-w-[220px] sm:max-w-xs" aria-current="page">${post.catalogNo}</li>
+              </ol>
+            </nav>
+
+            <!-- Article Header -->
+            <header class="pb-10 mb-10 hairline-b">
+              <div class="flex flex-wrap items-center gap-4 text-xs uppercase tracking-[0.22em] mb-5">
+                <span class="bg-oxblood text-bone px-3 py-1 font-medium">${post.catalogNo}</span>
+                <span class="text-oxblood font-semibold">${post.category}</span>
+                <span class="text-ash">&bull;</span>
+                <time datetime="${post.isoDate}" class="text-ash">${post.date}</time>
+                <span class="text-ash">&bull;</span>
+                <span class="text-ash">${post.readTime}</span>
+              </div>
+
+              <h1 class="poster-title text-4xl sm:text-6xl font-semibold text-bone mb-6">
+                ${post.title}
+              </h1>
+
+              <p class="text-lg sm:text-xl text-bone/80 font-light leading-relaxed">
+                ${post.excerpt}
+              </p>
+            </header>
+
+            <!-- Featured Exhibition Plate -->
+            <figure class="mb-12 hairline-all bg-charcoal">
+              <div class="aspect-[16/9] overflow-hidden">
+                <img
+                  src="${imgSrc}"
+                  alt="${post.imageAlt}"
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+              <figcaption class="px-5 py-3 text-[11px] uppercase tracking-[0.18em] text-ash hairline-t flex justify-between">
+                <span>Plate I &mdash; ${post.catalogNo}</span>
+                <span>The Shadow Lexicon Visual Archive</span>
+              </figcaption>
+            </figure>
+
+            <!-- Diagnostic Callout Grid: Tactic Signature vs. Counter-Protocol -->
+            <section aria-label="Diagnostic Summary" class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-14">
+              <div class="bg-charcoal hairline-all p-6 sm:p-7 border-l-2 border-l-oxblood">
+                <span class="text-[11px] uppercase tracking-[0.22em] text-oxblood font-semibold block mb-2">
+                  01 // Tactic Signature
+                </span>
+                <p class="text-sm text-bone/90 leading-relaxed">
+                  ${post.tacticSignature}
+                </p>
+              </div>
+              <div class="bg-charcoal hairline-all p-6 sm:p-7 border-l-2 border-l-bone">
+                <span class="text-[11px] uppercase tracking-[0.22em] text-bone font-semibold block mb-2">
+                  02 // Counter-Protocol
+                </span>
+                <p class="text-sm text-bone/90 leading-relaxed">
+                  ${post.counterProtocol}
+                </p>
+              </div>
+            </section>
+
+            <!-- Long-form Essay Body -->
+            <div class="space-y-10 text-base sm:text-[17px] text-bone/85 leading-[1.85]">
+              ${post.sections.map(sec => `
+                <section>
+                  <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-bone mb-4">${sec.heading}</h2>
+                  <div class="space-y-4">
+                    ${sec.paragraphs.map(p => `<p>${p}</p>`).join('')}
+                  </div>
+                </section>
+              `).join('')}
+            </div>
+
+            <!-- Post-to-Post Exhibition Navigation -->
+            <nav aria-label="Article navigation" class="mt-16 pt-10 hairline-t grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                ${prevPost ? `
+                  <a href="${prevPost.slug}" data-route="${prevPost.slug}" class="group block p-5 bg-charcoal hairline-all hover:border-bone/40 transition-colors">
+                    <span class="text-[10px] uppercase tracking-[0.22em] text-ash block mb-1">&larr; Previous Monograph</span>
+                    <span class="font-serif text-xl text-bone group-hover:text-oxblood transition-colors line-clamp-1">${prevPost.title}</span>
+                  </a>
+                ` : `
+                  <a href="blogs.html" data-route="blogs.html" class="group block p-5 bg-charcoal hairline-all hover:border-bone/40 transition-colors">
+                    <span class="text-[10px] uppercase tracking-[0.22em] text-ash block mb-1">&larr; Return to Index</span>
+                    <span class="font-serif text-xl text-bone group-hover:text-oxblood transition-colors">All Monographs</span>
+                  </a>
+                `}
+              </div>
+              <div>
+                ${nextPost ? `
+                  <a href="${nextPost.slug}" data-route="${nextPost.slug}" class="group block p-5 bg-charcoal hairline-all hover:border-bone/40 transition-colors text-left sm:text-right">
+                    <span class="text-[10px] uppercase tracking-[0.22em] text-ash block mb-1">Next Monograph &rarr;</span>
+                    <span class="font-serif text-xl text-bone group-hover:text-oxblood transition-colors line-clamp-1">${nextPost.title}</span>
+                  </a>
+                ` : `
+                  <a href="blogs.html" data-route="blogs.html" class="group block p-5 bg-charcoal hairline-all hover:border-bone/40 transition-colors text-left sm:text-right">
+                    <span class="text-[10px] uppercase tracking-[0.22em] text-ash block mb-1">Archive Complete &rarr;</span>
+                    <span class="font-serif text-xl text-bone group-hover:text-oxblood transition-colors">Browse Full Catalog</span>
+                  </a>
+                `}
+              </div>
+            </nav>
+          </article>
+        `;
+      }
+
+      /**
+       * Client-Side Router supporting index.html, blogs.html, about.html, and posts/post-1.html
+       */
+      let currentCategory = 'ALL';
+
+      function navigateTo(route, updateHash = true) {
+        const appRoot = document.getElementById('app-root');
+        let activePost = POSTS[0];
+
+        if (route === 'blogs.html') {
+          appRoot.innerHTML = renderBlogsView(currentCategory);
+        } else if (route === 'about.html') {
+          appRoot.innerHTML = renderAboutView();
+        } else if (route.startsWith('posts/post-1.html')) {
+          const hashPart = route.split('#')[1];
+          if (hashPart) {
+            const found = POSTS.find(p => p.id === hashPart);
+            if (found) activePost = found;
+          }
+          appRoot.innerHTML = renderPostView(activePost);
+        } else {
+          route = 'index.html';
+          appRoot.innerHTML = renderHomeView();
+        }
+
+        // Update active state on header links
+        const baseRoute = route.startsWith('posts/') ? 'blogs.html' : route;
+        document.querySelectorAll('.nav-item').forEach(link => {
+          if (link.getAttribute('data-route') === baseRoute) {
+            link.classList.add('nav-link-active');
+          } else {
+            link.classList.remove('nav-link-active');
+          }
+        });
+
+        // Update document head SEO tags & JSON-LD
+        updateDocumentHead(route, activePost);
+
+        if (updateHash) {
+          window.history.replaceState({ route }, '', `#${route}`);
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Intercept internal static route links so preview works seamlessly without 404s
+      document.addEventListener('click', function (e) {
+        const routeLink = e.target.closest('[data-route]');
+        if (routeLink) {
+          e.preventDefault();
+          const targetRoute = routeLink.getAttribute('data-route');
+          closeMobileMenu();
+          navigateTo(targetRoute);
+          return;
+        }
+
+        // Category filter buttons on blogs.html
+        const catBtn = e.target.closest('.category-filter-btn');
+        if (catBtn) {
+          currentCategory = catBtn.getAttribute('data-category');
+          navigateTo('blogs.html', false);
+        }
+      });
+
+      // Mobile Hamburger Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileNavDrawer = document.getElementById('mobile-nav-drawer');
+      const hamburgerIcon = document.getElementById('hamburger-icon');
+      const closeIcon = document.getElementById('close-icon');
+
+      function closeMobileMenu() {
+        mobileNavDrawer.classList.add('hidden');
+        hamburgerIcon.classList.remove('hidden');
+        closeIcon.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      mobileMenuBtn.addEventListener('click', function () {
+        const isOpen = !mobileNavDrawer.classList.contains('hidden');
+        if (isOpen) {
+          closeMobileMenu();
+        } else {
+          mobileNavDrawer.classList.remove('hidden');
+          hamburgerIcon.classList.add('hidden');
+          closeIcon.classList.remove('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        }
+      });
+
+      // =====================================================================
+      // STATIC MULTI-FILE SOURCE BUNDLE (index.html, blogs.html, about.html,
+      // posts/post-1.html, robots.txt, sitemap.xml)
+      // =====================================================================
+      const STATIC_FILES = {
+        'index.html': `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE SHADOW LEXICON — Archive of Dark Psychology & Cognitive Defense</title>
+  <meta name="description" content="A modernist editorial archive examining covert manipulation, coercive persuasion, and empirical protocols for psychological self-defense." />
+  <link rel="canonical" href="https://shadowlexicon.org/index.html" />
+  <meta property="og:title" content="THE SHADOW LEXICON — Archive of Dark Psychology & Cognitive Defense" />
+  <meta property="og:description" content="Recognising psychological manipulation, dismantling coercive tactics, and fortifying cognitive autonomy." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shadowlexicon.org/index.html" />
+  <meta property="og:image" content="https://shadowlexicon.org/assets/hero.jpg" />
+  <!-- GA4 Snippet Placeholder -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"><\/script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  <\/script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">THE SHADOW LEXICON</a>
+      <button class="hamburger" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" style="background-image: url('assets/hero.jpg');">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>Anatomy of Covert Persuasion.</h1>
+        <p class="subtitle">Recognising psychological manipulation, dismantling coercive tactics, and fortifying cognitive autonomy.</p>
+        <a href="blogs.html" class="cta-button">Click here to Read</a>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"><\/script>
+</body>
+</html>`,
+
+        'blogs.html': `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monograph Index — THE SHADOW LEXICON</title>
+  <meta name="description" content="Browse illustrated essays and defensive protocols decoding gaslighting, intermittent reinforcement, and covert coercion." />
+  <link rel="canonical" href="https://shadowlexicon.org/blogs.html" />
+  <meta property="og:title" content="Monograph Index — THE SHADOW LEXICON" />
+  <meta property="og:description" content="Browse illustrated essays and defensive protocols decoding gaslighting and covert coercion." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shadowlexicon.org/blogs.html" />
+  <meta property="og:image" content="https://shadowlexicon.org/assets/hero.jpg" />
+  <!-- GA4 Snippet Placeholder -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"><\/script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');<\/script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">THE SHADOW LEXICON</a>
+      <button class="hamburger" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="blogs.html" class="active">Blogs</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container section-pad">
+    <h1>Monographs on Coercion &amp; Defense</h1>
+    <div class="card-grid">
+      <article class="card">
+        <img src="assets/post-1.jpg" alt="Architectural shadow symbolizing fractured perception" loading="lazy" />
+        <div class="card-body">
+          <time datetime="2026-11-14">November 14, 2026</time>
+          <h2>The Architecture of Gaslighting: Epistemic Erosion &amp; Reality Testing</h2>
+          <p class="excerpt">How systematic contradiction and emotional invalidation dismantle confidence in memory—and how to build an external verification log.</p>
+          <a href="posts/post-1.html" class="read-link">Read &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </main>
+  <script src="app.js"><\/script>
+</body>
+</html>`,
+
+        'about.html': `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About &amp; Defensive Methodology — THE SHADOW LEXICON</title>
+  <meta name="description" content="Editorial manifesto, ethical boundaries, and empirical behavioral frameworks behind The Shadow Lexicon." />
+  <link rel="canonical" href="https://shadowlexicon.org/about.html" />
+  <meta property="og:title" content="About &amp; Defensive Methodology — THE SHADOW LEXICON" />
+  <meta property="og:description" content="Editorial manifesto and ethical boundaries behind The Shadow Lexicon." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shadowlexicon.org/about.html" />
+  <meta property="og:image" content="https://shadowlexicon.org/assets/hero.jpg" />
+  <!-- GA4 Snippet Placeholder -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"><\/script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');<\/script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">THE SHADOW LEXICON</a>
+      <button class="hamburger" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="about.html" class="active">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container section-pad">
+    <h1>Illumination as Cognitive Armor.</h1>
+    <p>Every framework published in this archive is written strictly for recognition, boundary preservation, and psychological self-defense.</p>
+  </main>
+  <script src="app.js"><\/script>
+</body>
+</html>`,
+
+        'posts/post-1.html': `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Architecture of Gaslighting — THE SHADOW LEXICON</title>
+  <meta name="description" content="How systematic contradiction and emotional invalidation dismantle confidence in memory—and how to build an external verification log." />
+  <link rel="canonical" href="https://shadowlexicon.org/posts/post-1.html" />
+  <meta property="og:title" content="The Architecture of Gaslighting — THE SHADOW LEXICON" />
+  <meta property="og:description" content="How systematic contradiction and emotional invalidation dismantle confidence in memory." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://shadowlexicon.org/posts/post-1.html" />
+  <meta property="og:image" content="https://shadowlexicon.org/assets/post-1.jpg" />
+
+  <!-- JSON-LD Placeholder: Article + BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "The Architecture of Gaslighting: Epistemic Erosion & Reality Testing",
+        "datePublished": "2026-11-14",
+        "dateModified": "2026-11-14",
+        "author": { "@type": "Organization", "name": "The Shadow Lexicon Editorial Board" },
+        "publisher": { "@type": "Organization", "name": "THE SHADOW LEXICON" },
+        "mainEntityOfPage": "https://shadowlexicon.org/posts/post-1.html"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://shadowlexicon.org/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "Blogs", "item": "https://shadowlexicon.org/blogs.html" },
+          { "@type": "ListItem", "position": 3, "name": "The Architecture of Gaslighting", "item": "https://shadowlexicon.org/posts/post-1.html" }
+        ]
+      }
+    ]
+  }
+  <\/script>
+
+  <!-- GA4 Snippet Placeholder -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"><\/script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');<\/script>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo">THE SHADOW LEXICON</a>
+      <button class="hamburger" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav class="nav-menu">
+        <a href="../index.html">Home</a>
+        <a href="../blogs.html" class="active">Blogs</a>
+        <a href="../about.html">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container section-pad">
+    <article>
+      <nav aria-label="Breadcrumb"><a href="../index.html">Home</a> / <a href="../blogs.html">Blogs</a> / Exhibit 01</nav>
+      <h1>The Architecture of Gaslighting: Epistemic Erosion &amp; Reality Testing</h1>
+      <time datetime="2026-11-14">November 14, 2026</time>
+      <img src="../assets/post-1.jpg" alt="Architectural shadow intersecting a museum wall" loading="lazy" />
+      <p>Gaslighting operates incrementally—through subtle edits to shared history that force the target to outsource their reality-testing apparatus.</p>
+    </article>
+  </main>
+  <script src="../app.js"><\/script>
+</body>
+</html>`,
+
+        'robots.txt': `User-agent: *
+Allow: /
+
+Sitemap: https://shadowlexicon.org/sitemap.xml`,
+
+        'sitemap.xml': `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://shadowlexicon.org/index.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://shadowlexicon.org/blogs.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://shadowlexicon.org/about.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shadowlexicon.org/posts/post-1.html</loc>
+    <lastmod>2026-11-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>`
+      };
+
+      // Modal Controls for Inspecting & Copying Static Multi-Page Files
+      const sourceModal = document.getElementById('source-modal');
+      const openModalBtn = document.getElementById('open-source-modal-btn');
+      const closeModalBtn = document.getElementById('close-source-modal-btn');
+      const fileTabsContainer = document.getElementById('source-file-tabs');
+      const activeFilePathEl = document.getElementById('active-file-path');
+      const sourceCodeDisplay = document.getElementById('source-code-display');
+      const copySourceBtn = document.getElementById('copy-source-btn');
+      let selectedSourceFile = 'index.html';
+
+      function renderSourceModal(fileName) {
+        selectedSourceFile = fileName;
+        activeFilePathEl.textContent = fileName;
+        sourceCodeDisplay.textContent = STATIC_FILES[fileName];
+
+        fileTabsContainer.innerHTML = Object.keys(STATIC_FILES).map(f => {
+          const isActive = f === fileName;
+          return `
+            <button
+              type="button"
+              data-src-file="${f}"
+              class="px-3 py-1.5 font-mono text-xs transition-colors hairline-all ${
+                isActive ? 'bg-oxblood text-bone border-oxblood' : 'bg-charcoal text-ash hover:text-bone'
+              }"
+            >
+              ${f}
+            </button>
+          `;
+        }).join('');
+      }
+
+      openModalBtn.addEventListener('click', () => {
+        renderSourceModal(selectedSourceFile);
+        sourceModal.classList.remove('hidden');
+      });
+
+      closeModalBtn.addEventListener('click', () => {
+        sourceModal.classList.add('hidden');
+      });
+
+      sourceModal.addEventListener('click', (e) => {
+        if (e.target === sourceModal) sourceModal.classList.add('hidden');
+        const tabBtn = e.target.closest('[data-src-file]');
+        if (tabBtn) renderSourceModal(tabBtn.getAttribute('data-src-file'));
+      });
+
+      copySourceBtn.addEventListener('click', () => {
+        const textArea = document.createElement('textarea');
+        textArea.value = STATIC_FILES[selectedSourceFile];
+        document.body.appendChild(textArea);
+        textArea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textArea);
+        copySourceBtn.textContent = 'Copied!';
+        setTimeout(() => {
+          copySourceBtn.textContent = 'Copy File Source';
+        }, 1800);
+      });
+
+      // Initialize route from URL hash or default to index.html
+      const initialHash = window.location.hash.replace(/^#/, '');
+      navigateTo(initialHash || 'index.html', false);
+    })();
+  </script>
+</body>
+</html>
